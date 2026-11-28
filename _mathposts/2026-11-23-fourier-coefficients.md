@@ -33,19 +33,25 @@ Since $$f\vert_{\rho^{-1}}(z)$$  is modular with respect to $$\rho\Gamma\rho^{-1
 It is clear in both these scenarios that if we start with a modular form with respect to $$\Gamma$$ then our action preserves modularity, holomorphy on $$\mathbb{H}$$ and holormophy at $$\infty$$ since if we could already translate cusps to be holomoprhic then we can just translate the cusps of the new function to those same places. Thus we have an action of $$GL_2(\mathbb{Q})^+$$ (or more generally $$GL_2(\mathbb{R})^+$$) on the space of modular forms of fixed level which changes the congruence subgroup. In the sequel to this post we can continue this story to define Hecke Operators but for now we will be happy knowing how to define modular forms with respect to congruence subgroups.
 
 >New Definition: A modular form with respect to a congruence subgroup $$\Gamma(M)$$ and level $$k$$ is a function $$f: \mathbb{H}\to \mathbb{C}$$ which is 
->1: Modular with respect to $$\Gamma(M)$$ 
->2: Holomorphic on $$\mathbb{H}$$
+>1: Modular with respect to $$\Gamma(M)$$\ 
+>2: Holomorphic on $$\mathbb{H}$$\
 >3: Holomorphic at the cusps. 
 
 These functions have fourier expansions at $$\infty$$ as $$f(z)=\sum_{n\geq 0} a_n e^{2\pi i nz/M}$$ and we can live our lives happily with these functions until someone comes along and tells you to think about fourier coefficients of automoprhic forms. 
 
 First we need to talk about automorphic forms. The asstute among you may have perked up seeing the function $$f\vert_{\rho}(z)=det(\rho)^{k/2}j(\rho,z)^{-k}f(\rho z)$$. We note that if f is modular with respect to $$\Gamma\subset SL_2(\mathbb{R})$$ then for all $$\gamma \in \Gamma$$, $$f\vert_{\gamma}(z)=f(z)$$. So our modular form is invariant under the action by our congruence subgroup. This motivates us to define a new function, taking group elements as input for some fixed z, as this function will be constant on $$\Gamma$$ then. We define for $$g\in SL_2(\mathbb{R})$$ $$\varphi(g)=j(g,i)^{-k}f(g i)$$.
 
-We note that this function is constant on $$\Gamma$$ as we promised and ranging $$g$$ over $$g=\begin{bmatrix}1&x\\0&1 \end{bmatrix} \begin{bmatrix}y^{1/2}&0\\0&y^{-1/2} \end{bmatrix}$$ gives us $$\varphi(g)=y^{k/2}f(z)$$. To fully understand our function we need to evaluate it on $$k_{\theta}=\begin{\bmatrix}cos(\theta)&-sin(\theta)&sin(\theta)&cos(\theta) \end{bmatrix}$$ which fixes $$i$$ thus $$\varphi(k_{\theta})=(i sin{\theta}+cos(\theta))^{-k/2}f(i)=e^{\pi i \theta k/2 }f(i)=e^{\pi i \theta k/2}\varphi(1)$$. This determines the function everywhere since $$SL_2(\mathbb{R})=SO_2(\mathbb{R}) \begin{bmatrix}1&n\\0&1 \end{bmatrix} \begin{bmatrix}a&0\\0&a^{-1} \end{bmatrix}$$. 
+We note that this function is constant on $$\Gamma$$ as we promised and ranging $$g$$ over $$g=\begin{bmatrix}1&x\\0&1 \end{bmatrix} \begin{bmatrix}y^{1/2}&0\\0&y^{-1/2} \end{bmatrix}$$ gives us $$\varphi(g)=y^{k/2}f(z)$$. To fully understand our function we need to evaluate it on $$k_{\theta}=\begin{\bmatrix} cos(\theta)&-sin(\theta)\\ sin(\theta)&cos(\theta) \end{bmatrix}$$ which fixes $$i$$ thus $$\varphi(k_{\theta})=(i sin{\theta}+cos(\theta))^{-k/2}f(i)=e^{\pi i \theta k/2 }f(i)=e^{\pi i \theta k/2}\varphi(1)$$. This determines the function everywhere since $$SL_2(\mathbb{R})=SO_2(\mathbb{R}) \begin{bmatrix}1&n\\0&1 \end{bmatrix} \begin{bmatrix}a&0\\0&a^{-1} \end{bmatrix}$$. 
 
-Now we need to extend our function to $$SL_2{\mathbb{A}}$$
+Now we need to extend our function to $$SL_2(\mathbb{A})=SL_2(\mathbb{Q})SL_2(\mathbb{R})K$$ where $$K$$ is the closure of $$\Gamma \in SL_2(\hat{\mathbb{Z}})$$. This means that $$SL_2(\mathbb{Q})\cap K=\Gamma$$ which gives us our function being well defined as if we have two representatives $$\gamma_1g_1k_1=\gamma_2g_2k_2$$ then $$\gamma_2^{-1}\gamma_1=g_2k_2k_1^{-1}g_1^{-1}$$ so at the finite places $$\gamma_2^{-1}\gamma_1=k_2k_1^{-1}$$ thus is in $$\Gamma$$ and thus $$g_2g_1^{-1}\in \Gamma$$ since $$\gamma_2\gammma_1^{-1}$$ is embedded diagonally. Thus we get invariance. [Remark on existence and construction of K].
 
-For $$GL_n$$ more generally, we have a Whitaker expansion.
+We have lifted $$f$$ to a function on $$SL_2(\mathbb{A})$$ which is invariant by $$SL_2(\mathbb{Q})$$, $$K$$ a compact open of the finite adeles, transforms by a one dimensional family under $$K_{\infty}=SO_2(\mathbb{R})$$. For the time being we shall skip the checks of $$Z_G$$ finiteness and moderate growth and accept that what we have in our hands is an automrophic form. (I have sat down and done the check of moderate growth as they are related to fourier coefficients).
+
+Now we can introduce the analogue of fourier coefficients for $$GL_n$$.
+
+>Definition: Let G be quasi-split reductive over F with a specified borel $$B$$, unipotetn $$N$$, character $$\psi: \mathbb{A}_F \to \mathbb{C}^{\cross}$$ trivial on $$N(F)$$. Then for any smooth vector $$\varphi \in L^2_{cusp}([G])$$ we have 
+[insert decomposition]
+
 
 Lets check for $$SL_2$$ that the Whitaker expansion collapses back to our classical fourier expansion.
 
