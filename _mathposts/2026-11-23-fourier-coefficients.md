@@ -19,7 +19,7 @@ This definition is only for modular forms with respect to the full sugroup $$\Ga
 
 In order to define modular forms with respect to congruence subgroups, it is fruitful to define an action of $$GL_2(\mathbb{Q})^+$$ on the space of holomorphic functions on $$\mathbb{H}$$.
 
-> Proposition: If $$f$$ is a modular form of weight $$k$$ and level $$\Gamma$$ and $$\rho \in GL_2(\mathbb{Q})^+$$, then $$f|_{\rho}(z)=det(\rho)^{k/2}j(\rho,z)^{-k}f(\rho z)$$ is a modular with respect to $$\rho^{-1}\Gamma\rho$$.
+> Proposition: If $$f$$ is a modular form of weight $$k$$ and level $$\Gamma$$ and $$\rho \in GL_2(\mathbb{Q})^+$$, then $$f\vert_{\rho}(z)=det(\rho)^{k/2}j(\rho,z)^{-k}f(\rho z)$$ is a modular with respect to $$\rho^{-1}\Gamma\rho$$.
 
 
 > Proposition: With the setup above, if $$\Gamma$$ is a congruence subgroup then $$\rho^{-1}\Gamma\rho^{-1}$$ is also a congruence subgroup
@@ -61,7 +61,7 @@ Lets check for $$SL_2$$ that the Whitaker expansion collapses back to our classi
 
 By direct computation we see that $$W_{\psi_a}^{\varphi}(g_{\infty})=\int_{[N]}\varphi(ng)\bar{\psi}(an)dn=\int_{\mathbb{Q}\backslash \mathbb{A}}y^{k/2}f(\begin{bmatrix}1&x\\0&1 \end{bmatrix} z)e^{-2\pi i ax}dx$$. We know that $$\mathbb{Q}\backslash \mathbb{A}=[0,N)\times N\hat{\mathbb{Z}}$$ so our integral splits over these terms. The component of this integral at infinity will be $$y^{k/2}\int_0^Nf(x+z)e^{-2\pi i ax}dx$$ which up to a change of variables will be a classical fourier coefficent. Thus by the same bounding arguement one can preform in the classical setting from the moderate growth condition, we conclude that our integral vanishes when $$a<0$$.
 
-The finite component of the integrals will be $$\prod \int_{N\hat{\mathbb{Z}}_p}\psi_p(ax_p)$$ and this will clearly vanish unless $$aN\hat{\mathbb{Z}}_p\subset \mathbb{Z}_p$$ thus $$Na\in \mathbb{Z}$$ thus $$a\in \mathbb{Z}/N$$ in order for our integral to be nonzero. Thus our fourier coefficients have bounded denominators.
+The finite component of the integrals will be $$\prod \int_{N\hat{\mathbb{Z}}_p}\psi_p(ax_p)dx_p$$ and this will clearly vanish unless $$aN\hat{\mathbb{Z}}_p\subset \mathbb{Z}_p$$ thus $$Na\in \mathbb{Z}$$ thus $$a\in \mathbb{Z}/N$$ in order for our integral to be nonzero. Thus our fourier coefficients have bounded denominators.
 
 
 
