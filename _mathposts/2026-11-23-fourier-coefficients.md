@@ -51,7 +51,7 @@ Now we can introduce the analogue of fourier coefficients for $$G=GL_n$$.
 
 >Definition: Fix $$B_n$$ the set of upper triangular matrices and $$N_n$$ its unipotent subgroup. We also fix a character $$\psi: \mathbb{A}_F \to \mathbb{C}^{x}$$ which is trivial on $$N_n(F)$$. Then for any smooth vector $$\varphi \in L^2_{cusp}([G])$$ we have $$\varphi(g)=\sum_{\gamma\in N_{n-1}(F)\backslash GL_{n-1}(F)} W^{\varphi}_{\psi}(\begin{bmatrix}\gamma & \\ &1 \end{bmatrix}g)$$ where $$W^{\varphi}_{\psi}(g)=\int_{[N_n]}\varphi(ng)\bar{\psi}(n)dn$$.
 
-One can look at Getz and Hanh's book to see a proof of the $$GL_2$$ case, which we shall follow for $$SL_2$$ to come to a convenient formulation.
+One can look at Getz and Hahn's book to see a proof of the $$GL_2$$ case, which we shall follow for $$SL_2$$ to come to a convenient formulation.
 
 For $$SL_2$$ we see that our unipotent of matrices of the form $$\begin{bmatrix}1&x\\0&1 \end{bmatrix}$$ gives us a copy of $$\mathbb{F}\backslash \mathbb{A}$$ thus we can preform classic fourier analysis for the function $$x \to \varphi(\begin{bmatrix}1&x\\0&1 \end{bmatrix}g)$$ to get that $$\varphi(g)=\sum_{a\in F^{x}}W^{\varphi}_{\psi_a}(g)$$ where $$\psi_a(x)=\psi(ax)$$ for our fixed $$\psi$$. 
 
