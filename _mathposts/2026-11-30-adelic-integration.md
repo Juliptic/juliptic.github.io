@@ -21,6 +21,9 @@ Now we must extend these ideas to reductive groups $$G$$ and their adelic points
 
 Of course as we saw before sometimes you can integrate weird functions and still converge. But in general for a function which is locally constant on a space with countably many disjoint opens $$U_i$$ then our integral is $$\int f(x)dx=\sum f(x_i)\mu(U_i)$$ and then the question of whether this converges comes down to the values of the functions. For example compact support kills half of these terms and locally constant usually reduces this to a finite sum, but even without that we can still converge if our terms decay fast enough.
 
-Now we should talk about the other big class of functions we care about, automorphic forms. We first note that automorphic forms are not compactly supported but are in some sense locally constant. This means that our integrals over all of $$G(\mathbb{A})$$ will basically never converge but we can hope they will on quotients.
+Now we should talk about the other big class of functions we care about, automorphic forms. We first note that automorphic forms are not compactly supported but are locally constant over $$G(\mathbb{A})$$. This means that our integrals over all of $$G(\mathbb{A})$$ will basically never converge but we can hope they will on quotients.
+
+
+
 
 ------
