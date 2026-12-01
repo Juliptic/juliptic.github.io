@@ -29,8 +29,9 @@ In order to define modular forms with respect to congruence subgroups, it is fru
 
 Looking forward, we want our modular forms to be function on $$\Gamma \backslash \mathbb{P}^1(\mathbb{C})$$ and our boundary will end up being $$\Gamma \backslash \mathbb{P}^1(\mathbb{Q})$$ which will be finite. A representative of each orbit $$\alpha_i$$ is called a cusp. Since  $$SL_2({\mathbb{Z}})$$ acts transitively we can find some $$\rho$$ such that $$\rho \alpha_i=[0,1]=\infty$$.  
 Since $$f\vert_{\rho^{-1}}(z)$$  is modular with respect to $$\rho\Gamma\rho^{-1}$$, then we know $$\begin{bmatrix}1&M \\ 0&1 \end{bmatrix}\in \rho\Gamma\rho^{-1}$$ for some $$M$$, thus our function is periodic and we have a fourier expansion 
-$$
+$$\begin{aligned}
 f(z)=\sum_{n\in \mathbb{Z}} a_n e^{2\pi i nz/M}
+\end{aligned}
 $$. 
 
 We define a modular for to be holomorphic at a cusp if the fourier coefficients in this expansion vanish for $$n<0$$ for all cusps.
