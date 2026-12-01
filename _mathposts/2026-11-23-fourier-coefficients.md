@@ -15,7 +15,9 @@ When you first learn about modular forms, one often immediately decomposes them 
 >2: Holomorphic on $$\mathbb{H}$$\
 >3 For $$q=e^{2\pi i z} $$ we have a fourier expansion as $$f(z)=\sum_{n\in \mathbb{Z}} a_n q^n$$ and that $$a_n=0$$ if $$n<0$$(Holomorphic at infinity)
 
-This definition is only for modular forms with respect to the full sugroup $$\Gamma=SL_2(\mathbb{Z})$$. Before we discuss the correct definition for congruence subgroups, we should remark about how we achieve our fourier expansion. We have $$\begin{bmatrix}1&1\\0&1 \end{bmatrix} \in SL_2(\mathbb{Z})$$ which acts via $$z\to z+1$$ thus $$f(z)=f(z+1)$$ so modular forms of level $$SL_2(\mathbb{Z})$$ are periodic with period 1, so by general fourier analysis have an expansion as $$f(z)=\sum_{n\in \mathbb{Z}} a_n e^{2\pi i n z}$$ where $$a_n=e^{2\pi n y}\int_0^1f(x+iy)e^{-2\pi i nx}dx$$. 
+This definition is only for modular forms with respect to the full sugroup $$\Gamma=SL_2(\mathbb{Z})$$. Before we discuss the correct definition for congruence subgroups, we should remark about how we achieve our fourier expansion. We have $$\begin{bmatrix}1&1\\0&1 \end{bmatrix} \in SL_2(\mathbb{Z})$$ which acts via $$z\to z+1$$ thus $$f(z)=f(z+1)$$ so modular forms of level $$SL_2(\mathbb{Z})$$ are periodic with period 1, so by general fourier analysis have an expansion as $$f(z)=\sum_{n\in \mathbb{Z}} a_n e^{2\pi i n z}$$ where 
+
+$$a_n=e^{2\pi n y}\int_0^1f(x+iy)e^{-2\pi i nx}dx$$. 
 
 We should really think of $$e^{2\pi i z}$$ as a character coming out of the fourier expansion rather than first thinking of it as a coordinate $$q$$.
 
@@ -47,9 +49,17 @@ It is clear in both these scenarios that if we start with a modular form with re
 
 These functions have fourier expansions at $$\infty$$ as $$f(z)=\sum_{n\geq 0} a_n e^{2\pi i nz/M}$$ and we can live our lives happily with these functions until someone comes along and tells you to think about fourier coefficients of automoprhic forms. 
 
-First we need to talk about automorphic forms. The asstute among you may have perked up seeing the function $$f\vert_{\rho}(z)=det(\rho)^{k/2}j(\rho,z)^{-k}f(\rho z)$$. We note that if f is modular with respect to $$\Gamma\subset SL_2(\mathbb{R})$$ then for all $$\gamma \in \Gamma$$, $$f\vert_{\gamma}(z)=f(z)$$. So our modular form is invariant under the action by our congruence subgroup. This motivates us to define a new function, taking group elements as input for some fixed z, as this function will be constant on $$\Gamma$$ then. We define for $$g\in SL_2(\mathbb{R})$$ $$\varphi(g)=j(g,i)^{-k}f(g i)$$.
+First we need to talk about automorphic forms. The asstute among you may have perked up seeing the function 
 
-We note that this function is constant on $$\Gamma$$ as we promised and ranging $$g$$ over $$g=\begin{bmatrix}1&x\\0&1 \end{bmatrix} \begin{bmatrix}y^{1/2}&0\\0&y^{-1/2} \end{bmatrix}$$ gives us $$\varphi(g)=y^{k/2}f(z)$$. To fully understand our function we need to evaluate it on $$k_{\theta}=\begin{bmatrix} cos(\theta)&-sin(\theta)\\ sin(\theta)&cos(\theta) \end{bmatrix}$$ which fixes $$i$$ thus $$\varphi(k_{\theta})=(i sin{\theta}+cos(\theta))^{-k/2}f(i)=e^{\pi i \theta k/2 }f(i)=e^{\pi i \theta k/2}\varphi(1)$$. This determines the function everywhere since $$SL_2(\mathbb{R})=SO_2(\mathbb{R}) \begin{bmatrix}1&n\\0&1 \end{bmatrix} \begin{bmatrix}a&0\\0&a^{-1} \end{bmatrix}$$. 
+$$f\vert_{\rho}(z)=det(\rho)^{k/2}j(\rho,z)^{-k}f(\rho z)$$ 
+
+We note that if f is modular with respect to $$\Gamma\subset SL_2(\mathbb{R})$$ then for all $$\gamma \in \Gamma$$, $$f\vert_{\gamma}(z)=f(z)$$. So our modular form is invariant under the action by our congruence subgroup. This motivates us to define a new function, taking group elements as input for some fixed z, as this function will be constant on $$\Gamma$$ then. We define for $$g\in SL_2(\mathbb{R})$$ $$\varphi(g)=j(g,i)^{-k}f(g i)$$.
+
+We note that this function is constant on $$\Gamma$$ as we promised and ranging $$g$$ over $$g=\begin{bmatrix}1&x\\0&1 \end{bmatrix} \begin{bmatrix}y^{1/2}&0\\0&y^{-1/2} \end{bmatrix}$$ gives us $$\varphi(g)=y^{k/2}f(z)$$. To fully understand our function we need to evaluate it on $$k_{\theta}=\begin{bmatrix} cos(\theta)&-sin(\theta)\\ sin(\theta)&cos(\theta) \end{bmatrix}$$ which fixes $$i$$ thus 
+
+$$\varphi(k_{\theta})=(i sin{\theta}+cos(\theta))^{-k/2}f(i)=e^{\pi i \theta k/2 }f(i)=e^{\pi i \theta k/2}\varphi(1)$$
+
+This determines the function everywhere since $$SL_2(\mathbb{R})=SO_2(\mathbb{R}) \begin{bmatrix}1&n\\0&1 \end{bmatrix} \begin{bmatrix}a&0\\0&a^{-1} \end{bmatrix}$$. 
 
 Now we need to extend our function to $$SL_2(\mathbb{A})$$. By strong approximation we have that $$SL_2(\mathbb{A})=SL_2(\mathbb{Q})SL_2(\mathbb{R})K$$ where $$K$$ is the closure of $$\Gamma \in SL_2(\hat{\mathbb{Z}})$$ meaning that $$SL_2(\mathbb{Q})\cap K=\Gamma$$. For an arbitrary adele $$g$$ we can split it into $$\gamma gk$$ where $$g$$ is any component at the infinite place and $$k$$ is a component at all of the finite places living in $$K$$. Our function is well defined as if we have two representatives $$\gamma_1g_1k_1=\gamma_2g_2k_2$$ then $$\gamma_2^{-1}\gamma_1=g_2k_2k_1^{-1}g_1^{-1}$$ so at the finite places $$\gamma_2^{-1}\gamma_1=k_2k_1^{-1}$$ thus is in $$\Gamma$$ and thus $$g_2g_1^{-1}\in \Gamma$$ since $$\gamma_2\gamma_1^{-1}$$ is embedded diagonally. Thus we get invariance.
 
@@ -57,7 +67,8 @@ We have lifted $$f$$ to a function on $$SL_2(\mathbb{A})$$ which is invariant by
 
 Now we can introduce the analogue of fourier coefficients for $$G=GL_n$$.
 
->Definition: Fix $$B_n$$ the set of upper triangular matrices and $$N_n$$ its unipotent subgroup. We also fix a character $$\psi: \mathbb{A}_F \to \mathbb{C}^{\times}$$ which is trivial on $$N_n(F)$$. Then for any smooth vector $$\varphi \in L^2_{cusp}([G])$$ we have $$\varphi(g)=\sum_{\gamma\in N_{n-1}(F)\backslash GL_{n-1}(F)} W^{\varphi}_{\psi}(\begin{bmatrix}\gamma & \\ &1 \end{bmatrix}g)$$ where $$W^{\varphi}_{\psi}(g)=\int_{[N_n]}\varphi(ng)\bar{\psi}(n)dn$$.
+>Definition: Fix $$B_n$$ the set of upper triangular matrices and $$N_n$$ its unipotent subgroup. We also fix a character $$\psi: \mathbb{A}_F \to \mathbb{C}^{\times}$$ which is trivial on $$N_n(F)$$. Then for any smooth vector $$\varphi \in L^2_{cusp}([G])$$ we have $$\varphi(g)=\sum_{\gamma\in N_{n-1}(F)\backslash GL_{n-1}(F)} W^{\varphi}_{\psi}(\begin{bmatrix}\gamma & \\ &1 \end{bmatrix}g)$$ where 
+>$$W^{\varphi}_{\psi}(g)=\int_{[N_n]}\varphi(ng)\bar{\psi}(n)dn$$.
 
 One can look at Getz and Hahn's book to see a proof of the $$GL_2$$ case, which we shall follow for $$SL_2$$ to come to a convenient formulation.
 
@@ -67,7 +78,15 @@ One can further manipulate this formulation to prove the result above or a sligh
 
 Lets check for $$SL_2$$ that the Whitaker expansion collapses back to our classical fourier expansion when we take $$\psi(x)=e^{2\pi i x}$$ at the infinite place, $$e^{-2\pi i \{x\}_p }$$ at the finite places and set $$g_{\infty}=\begin{bmatrix}1&x\\0&1 \end{bmatrix} \begin{bmatrix}y^{1/2}&0\\0&y^{-1/2} \end{bmatrix} $$
 
-By direct computation we see that $$W_{\psi_a}^{\varphi}(g_{\infty})=\int_{[N]}\varphi(ng)\bar{\psi}(an)dn=\int_{\mathbb{Q}\backslash \mathbb{A}}y^{k/2}f(\begin{bmatrix}1&x\\0&1 \end{bmatrix} z)e^{-2\pi i ax}dx$$. We know that $$\mathbb{Q}\backslash \mathbb{A}=[0,N)\times N\hat{\mathbb{Z}}$$ so our integral splits over these terms. The component of this integral at infinity will be $$y^{k/2}\int_0^Nf(x+z)e^{-2\pi i ax}dx$$ which up to a change of variables will be a classical fourier coefficent. Thus by the same bounding arguement one can preform in the classical setting from the moderate growth condition, we conclude that our integral vanishes when $$a<0$$.
+By direct computation we see that 
+
+$$W_{\psi_a}^{\varphi}(g_{\infty})=\int_{[N]}\varphi(ng)\bar{\psi}(an)dn=\int_{\mathbb{Q}\backslash \mathbb{A}}y^{k/2}f(\begin{bmatrix}1&x\\0&1 \end{bmatrix} z)e^{-2\pi i ax}dx$$ 
+
+We know that $$\mathbb{Q}\backslash \mathbb{A}=[0,N)\times N\hat{\mathbb{Z}}$$ so our integral splits over these terms. The component of this integral at infinity will be 
+
+$$y^{k/2}\int_0^Nf(x+z)e^{-2\pi i ax}dx$$ 
+
+which up to a change of variables will be a classical fourier coefficent. Thus by the same bounding arguement one can preform in the classical setting from the moderate growth condition, we conclude that our integral vanishes when $$a<0$$.
 
 The finite component of the integrals will be $$\prod \int_{N\hat{\mathbb{Z}}_p}\psi_p(ax_p)dx_p$$ and this will clearly vanish unless $$aN\hat{\mathbb{Z}}_p\subset \mathbb{Z}_p$$. This is because our character function is trivial exactly on $$\mathbb{Z}_p$$.  thus $$Na\in \mathbb{Z}_p\cap \mathbb{Q}=\mathbb{Z}$$ thus $$a\in \mathbb{Z}/N$$ in order for our integral to be nonzero. Thus our fourier coefficients have bounded denominators.
 
