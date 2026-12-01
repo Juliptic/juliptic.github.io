@@ -10,8 +10,8 @@ tags:
 
 When you first learn about modular forms, one often immediately decomposes them with a fourier expansion. 
 
->Definition: A modular form of weight $$k$$ level $$\Gamma=SL_2(\mathbb{Z})$$ is a function $$\mathbb{H}\to \mathbb{C}$$ which is 
->1: $$\forall \gamma=\begin{bmatrix}a&b\\ c&d\end{bmatrix} \in \Gamma$$, $$f(\gamma z)=j(\gamma,z)^{k}f(z)$$ where $$j(\gamma,z)=cz+d$$\(Modularity with respect to Gamma)
+>Definition: A modular form of weight $$k$$ level $$\Gamma=SL_2(\mathbb{Z})$$ is a function $$\mathbb{H}\to \mathbb{C}$$ which is \
+>1: $$\forall \gamma=\begin{bmatrix}a&b\\ c&d\end{bmatrix} \in \Gamma$$, $$f(\gamma z)=j(\gamma,z)^{k}f(z)$$ where $$j(\gamma,z)=cz+d$$\(Modularity with respect to Gamma)\
 >2: Holomorphic on $$\mathbb{H}$$\
 >3 For $$q=e^{2\pi i z} $$ we have a fourier expansion as $$f(z)=\sum_{n\in \mathbb{Z}} a_n q^n$$ and that $$a_n=0$$ if $$n<0$$(Holomorphic at infinity)
 
@@ -36,9 +36,9 @@ We define a modular for to be holomorphic at a cusp if the fourier coefficients 
 
 It is clear in both these scenarios that if we start with a modular form with respect to $$\Gamma$$ then our action preserves modularity, holomorphy on $$\mathbb{H}$$ and holormophy at $$\infty$$ since if we could already translate cusps to be holomoprhic then we can just translate the cusps of the new function to those same places. Thus we have an action of $$GL_2(\mathbb{Q})^+$$ (or more generally $$GL_2(\mathbb{R})^+$$) on the space of modular forms of fixed weight which changes the congruence subgroup. In the sequel to this post we can continue this story to define Hecke Operators but for now we will be content knowing how to define modular forms with respect to general congruence subgroups.
 
->New Definition: A modular form with respect to a congruence subgroup $$\Gamma(M)$$ and level $$k$$ is a function $$f: \mathbb{H}\to \mathbb{C}$$ which is 
->1: Modular with respect to $$\Gamma(M)$$
->2: Holomorphic on $$\mathbb{H}$$
+>New Definition: A modular form with respect to a congruence subgroup $$\Gamma(M)$$ and level $$k$$ is a function $$f: \mathbb{H}\to \mathbb{C}$$ which is \
+>1: Modular with respect to $$\Gamma(M)$$\
+>2: Holomorphic on $$\mathbb{H}$$\
 >3: Holomorphic at the cusps. 
 
 These functions have fourier expansions at $$\infty$$ as $$f(z)=\sum_{n\geq 0} a_n e^{2\pi i nz/M}$$ and we can live our lives happily with these functions until someone comes along and tells you to think about fourier coefficients of automoprhic forms. 
