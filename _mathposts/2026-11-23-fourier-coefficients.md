@@ -17,7 +17,7 @@ When you first learn about modular forms, one often immediately decomposes them 
 
 This definition is only for modular forms with respect to the full sugroup $$\Gamma=SL_2(\mathbb{Z})$$. Before we discuss the correct definition for congruence subgroups, we should remark about how we achieve our fourier expansion. We have $$\begin{bmatrix}1&1\\0&1 \end{bmatrix} \in SL_2(\mathbb{Z})$$ which acts via $$z\to z+1$$ thus $$f(z)=f(z+1)$$ so modular forms of level $$SL_2(\mathbb{Z})$$ are periodic with period 1, so by general fourier analysis have an expansion as $$f(z)=\sum_{n\in \mathbb{Z}} a_n e^{2\pi i n z}$$ where 
 
-$$a_n=e^{2\pi n y}\int_0^1f(x+iy)e^{-2\pi i nx}dx$$. 
+$$a_n=e^{2\pi n y}\int_0^1f(x+iy)e^{-2\pi i nx}dx$$ 
 
 We should really think of $$e^{2\pi i z}$$ as a character coming out of the fourier expansion rather than first thinking of it as a coordinate $$q$$.
 
@@ -68,6 +68,7 @@ We have lifted $$f$$ to a function on $$SL_2(\mathbb{A})$$ which is invariant by
 Now we can introduce the analogue of fourier coefficients for $$G=GL_n$$.
 
 >Definition: Fix $$B_n$$ the set of upper triangular matrices and $$N_n$$ its unipotent subgroup. We also fix a character $$\psi: \mathbb{A}_F \to \mathbb{C}^{\times}$$ which is trivial on $$N_n(F)$$. Then for any smooth vector $$\varphi \in L^2_{cusp}([G])$$ we have $$\varphi(g)=\sum_{\gamma\in N_{n-1}(F)\backslash GL_{n-1}(F)} W^{\varphi}_{\psi}(\begin{bmatrix}\gamma & \\ &1 \end{bmatrix}g)$$ where 
+
 >$$W^{\varphi}_{\psi}(g)=\int_{[N_n]}\varphi(ng)\bar{\psi}(n)dn$$.
 
 One can look at Getz and Hahn's book to see a proof of the $$GL_2$$ case, which we shall follow for $$SL_2$$ to come to a convenient formulation.
@@ -80,7 +81,7 @@ Lets check for $$SL_2$$ that the Whitaker expansion collapses back to our classi
 
 By direct computation we see that 
 
-$$W_{\psi_a}^{\varphi}(g_{\infty})=\int_{[N]}\varphi(ng)\bar{\psi}(an)dn=\int_{\mathbb{Q}\backslash \mathbb{A}}y^{k/2}f(\begin{bmatrix}1&x\\0&1 \end{bmatrix} z)e^{-2\pi i ax}dx$$ 
+$$W_{\psi_a}^{\varphi}(g_{\infty})=\int_{[N]}\varphi(ng)\bar{\psi}(an)dn=\int_{\mathbb{Q}\backslash \mathbb{A}}y^{k/2}f(\begin{bmatrix}1&x\\0&1 \end{bmatrix} z)\bar{\psi}(ax)dx$$ 
 
 We know that $$\mathbb{Q}\backslash \mathbb{A}=[0,N)\times N\hat{\mathbb{Z}}$$ so our integral splits over these terms. The component of this integral at infinity will be 
 
