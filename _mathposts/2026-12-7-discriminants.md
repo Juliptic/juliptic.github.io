@@ -1,5 +1,5 @@
 ---
-title: 'Facts About Number Rings'
+title: 'Discriminants'
 date: 2026-12-7
 author_profile: false
 permalink: /posts/2026/12/discriminants/
@@ -7,7 +7,7 @@ tags:
   - Number Theory
 ---
 
-Given an extension of number fields $$L/K$$ one naturally asks what primes ramify. \
+Given an extension of number fields $$L/K$$ one naturally asks what primes ramify.
 
 We give a slightly nonstandard proof via local theory and avoiding discussions of the trace pairing.
 
