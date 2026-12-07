@@ -8,7 +8,7 @@ tags:
   - Automoprhic Representations
 ---
 
-We record the classical facts about basic number rings.
+We record the classical facts about basic number rings. (This post is a work in progress)
 
 Given a number field $$K$$ its ring of integers is the integral closure of $$\mathbb{Z}$$ in $$K$$ and is denoted $$\mathcal{O}_K$$.
 

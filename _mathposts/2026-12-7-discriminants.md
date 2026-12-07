@@ -1,6 +1,6 @@
 ---
 title: 'Facts About Number Rings'
-date: 2027-12-7
+date: 2026-12-7
 author_profile: false
 permalink: /posts/2026/12/discriminants/
 tags:
