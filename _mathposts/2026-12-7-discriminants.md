@@ -43,7 +43,7 @@ Now if we push each of our bases through the matrix of embeddings and take the d
 
 Now we have to lift local bases. Again assume we have local bases $$\beta_{\mathfrak{q}}$$ which we think of as living in $$\prod \mathcal{O}_{L_\mathfrak{q}}$$. By the Chinese Remainder Theorem (or more generally Weak Approximation), $$\mathcal{O}_L$$ is dense in $$\prod \mathcal{O}_{L_\mathfrak{q}}$$ so we can lift our elements to a basis $$\alpha_1,\cdots \alpha_n$$ such that $$\alpha_i=\beta_i \mod \mathfrak{q}^N$$ where by $$\beta_i$$ we mean its term at the $$\mathfrak{q}$$ place. 
 
-Now if we try to take the discrminant of this global basis via the process above and get our change of basis matrix between the diagonal embedding and our $$\beta_i$$ we will see that our for our change of basis matrix $$A$$we have  $$A\cong I \mod \mathfrak{p}\mathcal{O}_{K_{\mathfrak{p}}}$$ assuming we took $$N$$ such that $$N>max(e(\mathfrak{q}/\mathfrak{p}))$$ so $$\mathfrak{p}\subset \prod\mathfrac{q}^N$$. This implies the determinant of our change of basis matrix will again be a unit in $$\mathcal{O}_{K_{\mathfrak{p}}}^{\times}$$ so the discriminants will generate the same ideal.
+Now if we try to take the discrminant of this global basis via the process above and get our change of basis matrix between the diagonal embedding and our $$\beta_i$$ we will see that our for our change of basis matrix $$A$$we have  $$A\cong I \mod \mathfrak{p}\mathcal{O}_{K_{\mathfrak{p}}}$$ assuming we took $$N$$ such that $$N>max(e(\mathfrak{q}/\mathfrak{p}))$$ so $$\mathfrak{p}\subset \prod\mathfrak{q}^N$$. This implies the determinant of our change of basis matrix will again be a unit in $$\mathcal{O}_{K_{\mathfrak{p}}}^{\times}$$ so the discriminants will generate the same ideal.
 
 
 
