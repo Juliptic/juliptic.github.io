@@ -46,6 +46,8 @@ $$N_{L/K}(f'(\alpha))=\prod_i f'(\alpha_i)=\prod_i \prod_{j\not= i}(\alpha_i-\al
 
 so we are done.
 
+Secretly to make the above argument we need to know that the discriminant and different commute with completions and localizations. This is easy for the different as its true for $$\Omega_{L/K}$$ but for the discriminant one likely needs the argument I gave in my other discriminants post about local spliting of the discriminant.
+
 Vakil gives some comments about how one can intepret taking the norm of the different as pushing forward an effectove divisor on the curve which I think is nice but I will not think more about at this time. We have satisfied our desire for geometric motivation well enough. Its another reminder that demanding arithmetic analogues when someone starts stating facts for varieties and algebras over $$k$$ often is fruitful.
 
 
