@@ -18,7 +18,7 @@ We should analyze the map that we have here and attached adjectives. Since $$\ma
 We see our map is relative dimension $$0$$ so our map will be smooth when $$\Omega_{L/K}$$ vanishes, which it does excatly outside of $$\mathfrak{D}_{L/K}$$. Thus our map is smooth, flat and unramified, outside of those primes, meaning it is etale. There are many equivalent definitions of etale, but the most important is the following
 >Proposition (Vakil 24.8.D): A map $$\pi : X\to Y$$ is etale iff $$\pi$$ is locally finite presentation, flat, and $$\pi^{-1}(q)$$ is the disjoint union of schemes of the form $$Spec(K)$$, where $$K$$ is a finite seperable extension of $$\kappa(q)$$.
 
-This characterization will helf us connection the algebraic geometric notion of unramified with our notion in number theory.
+This characterization will help us connect the algebraic geometric notion of unramified with our notion in number theory.
 
 Over any point $$\mathfrak{p}\in Spec \mathcal{O}_K$$ the fiber is 
 
