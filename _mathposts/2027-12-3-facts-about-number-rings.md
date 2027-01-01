@@ -54,7 +54,7 @@ $$\mathfrak{p}\mathcal{O}_L=\mathfrak{q}_1^{e_1}\cdots \mathfrak{q}_r^{e_r}$$
 
 We refer to each $$e_i$$ as the ramification index of $$\mathfrak{q}_i$$ over $$\mathfrak{p}$$ and set $$f_i=[\mathcal{O}_L/\mathfrak{q}_i \colon \mathcal{O}_K/\mathfrak{p}]$$ which we call the intertia index.
 
->Theorem: $$\sum_{i=1}^{r}e_if_i=n$$ generally and if $$L/K$$ is galois then all $$e_i=e_j$$ and $$f_i=f_j$$ for all primes $$\mathfraK{q}_i$$ and $$\mathfrak{q}_j$$ over the same prime.
+>Theorem: Given an extension $$L/K$$ of degree $$n$$ with $$\mathfrak{p}\mathcal{O}_L=\mathfrak{q}_1^{e_1}\cdots \mathfrak{q}_r^{e_r}$$, we have $$\sum_{i=1}^{r}e_if_i=n$$ generally and if $$L/K$$ is galois then all $$e_i=e_j$$ and $$f_i=f_j$$ for all primes $$\mathfrak{q}_i$$ and $$\mathfrak{q}_j$$ over the same prime.
 
 >Definition: For an exntesion $$L/K$$ of number fields, the discriminant of a K-basis $$\alpha_1 \cdots \alpha_n $$ is the determinant squared of $$\sigma_j(\alpha_i)$$ where $$\sigma_j$$ are the $$n$$ embeddings of $$L$$ which are the same on $$K$$. One can envision these embeddings as indexed by the degree of the field extension corresponding to different roots of the minimal polynomial.
 
