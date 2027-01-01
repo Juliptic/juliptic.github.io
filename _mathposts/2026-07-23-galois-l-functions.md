@@ -24,6 +24,7 @@ Last we must check our definition is well defined for primes $$\mathfrak{q}$$ ov
 
 So we have a well defined L function which converges for $$Re(s)>1$$. I will note because it came up in my research last week that you would get the same L function if instead of taking your representation you instead took $$\chi_{\rho}(g)=Tr(\rho(g))$$, the character of the representation and built the L function for this representation. 
 
-Artins Conjecture: If $$\rho $$ is an irreducible representation then $$L(s,\rho)$$ is an entire function. This is known if $$dim \rho =1$$ and in some other cases. The dimension 1 case was apparently known to Artin and Hecke, but I am confused on the connection between this result and tate's thesis. 
+Artin Conjecture: If $$\rho $$ is an irreducible representation then $$L(s,\rho)$$ is an entire function. This is known if $$dim \rho =1$$ and in some other cases. The dimension 1 case was apparently known to Artin and Hecke, but I am confused on the connection between this result and tate's thesis. 
+
 
 ------
